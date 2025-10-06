@@ -1,0 +1,276 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #1b4de4, #7b4df3);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-left: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav ul li a:hover {
+  color: #ffd700;
+}
+
+.acciones-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.buscador {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  width: 180px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.boton1, .boton-secundario {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.boton2 {
+  background: #ffd700;
+  color: #111;
+}
+
+.boton3 {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.inicio {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 70px 50px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.presentacion {
+  max-width: 600px;
+}
+
+.presentacion h2 {
+  font-size: 2.6rem;
+  line-height: 1.4;
+}
+
+.presentacion .resaltado {
+  color: #ffd700;
+}
+
+.presentacion p {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+.imagen-principal img {
+  max-width: 500px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.tendencias {
+  padding: 50px;
+}
+
+.tendencias h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 20px;
+  width: 180px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-8px);
+}
+
+.comunidad {
+  padding: 50px;
+}
+
+.comunidad h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+.cards-redondas {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.circle-card {
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.icono-jugador {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffd166, #ffcb6b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #111;
+  margin: 0 auto;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+.circle-card figcaption {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.circle-card:hover {
+  transform: scale(1.1);
+}
+
+footer {
+  background: #111;
+  color: #bbb;
+  padding: 50px;
+  margin-top: 50px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.footer-links article {
+  max-width: 250px;
+}
+
+.footer-links h3,
+.footer-links h4 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+footer ul li {
+  margin: 6px 0;
+}
+
+footer ul li a {
+  text-decoration: none;
+  color: #bbb;
+  transition: color 0.2s;
+}
+
+footer ul li a:hover {
+  color: #fff;
+}
+
+.copy {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 20px;
+  color: #777;
+}
+
+@media(max-width: 900px) {
+  .inicio {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .imagen-principal img {
+    max-width: 90%;
+  }
+
+  .cards {
+    justify-content: center;
+  }
+
+  .cards-redondas {
+    justify-content: center;
+  }
+}

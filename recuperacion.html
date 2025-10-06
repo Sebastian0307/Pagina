@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Contraseña - VolleyScan</title>
+    <link rel="stylesheet" href="Estilos/recuperacion.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="logo">VolleyScan</div>
+        <nav class="nav-A">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#">Funciones</a></li>
+                <li><a href="#">Comunidad</a></li>
+                <li><a href="#">Planes</a></li>
+            </ul>
+        </nav>
+        <button class="login-btn active">Recuperar contraseña</button>
+    </header>
+
+    <main class="login-container">
+        <section class="login-box">
+            <h1>Recuperar Contraseña</h1>
+            <form>
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" placeholder="Escribe tu correo aqui" required>
+
+                <p>Ingresa tu correo electrónico y te enviaremos un enlace para restablecer tu contraseña.</p>
+
+                <button type="submit" class="primary-btn">Enviar enlace</button>
+            </form>
+
+            <p class="extra-links">
+                ¿Recordaste tu contraseña? <a href="inicio_sesion.html">Inicia sesión</a><br>
+                ¿No tienes cuenta? <a href="register.html">Regístrate</a>
+            </p>
+
+            <button class="volver-btn" onclick="location.href='index.html'">Volver al inicio</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>¡SÍGUENOS!</p>
+        <a href="https://www.instagram.com/tu_usuario" target="_blank" class="instagram-icon"></a>
+        <img src="icon/instagram-logo.png" alt="Instagram" class="icono-ins">
+        <a href="https://www.facebook.com/" target="_blank" class="facebook-icon"></a>
+        <img src="icon/facebook.png" alt="Facebook" class="icono-fac">
+    </footer>
+</body>
+
+</html>

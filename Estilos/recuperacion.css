@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("..//imagenes/Fondo.png") center/cover no-repeat fixed;
+  color: #fff;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #1e4bcc;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #4fd1c5;
+}
+
+.login-btn {
+  background: #2563eb;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: #fff;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.login-box h1 {
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  color: #fff;
+}
+
+.login-box label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.login-box p {
+  font-size: 0.95rem;
+  color: #d1d1d1;
+  margin-bottom: 20px;
+}
+
+.primary-btn {
+  width: 100%;
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background-color: #1e4bcc;
+}
+
+.volver-btn {
+  margin-top: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.volver-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.extra-links {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.extra-links a {
+  color: #4fd1c5;
+  text-decoration: none;
+}
+
+.extra-links a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  background-color: rgba(141, 139, 131, 0.1);
+  padding: 20px;
+}
+
+.icono-ins, .icono-fac {
+  width: 4%;
+  height: auto;
+}

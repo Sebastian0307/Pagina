@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>VolleyScan · Dashboard</title>
+    <link rel="stylesheet" href="Estilos/Dashboard.css">
+</head>
+
+<body>
+    <aside class="barra-izquierda" aria-label="Barra lateral">
+        <header class="marca">
+            <h1>VolleyScan</h1>
+            <p class="submarca">Entrena · Corrige · Mejora</p>
+        </header>
+
+        <nav class="navegacion" aria-label="Navegación principal">
+            <ul>
+                <li><button type="button" class="boton-nav activo" data-panel="panelPerfil">Perfil</button></li>
+                <li><button type="button" class="boton-nav" data-panel="panelRutinas">Rutinas</button></li>
+                <li><button type="button" class="boton-nav" data-panel="panelProgreso">Progreso</button></li>
+                <li><button type="button" class="boton-nav" data-panel="panelSesiones">Reservar sesiones</button></li>
+                <li><button type="button" class="boton-nav" data-panel="panelChat">Chat</button></li>
+            </ul>
+        </nav>
+
+        <footer class="pie-izquierda">
+            <small>© 2025 VolleyScan</small>
+        </footer>
+    </aside>
+
+    <main class="panel-principal">
+        <header class="cabecera">
+            <figure class="usuario-cabecera">
+                <img id="fotoUsuario"
+                    src="https://ui-avatars.com/api/?name=Sebasti%C3%A1n+Mart%C3%ADnez&background=ffd166&color=0b1220"
+                    alt="Foto Sebastián">
+                <figcaption>
+                    <strong id="nombreUsuario">Sebastián Martínez</strong>
+                    <span class="texto-pequeno">Jugador · Armador</span>
+                </figcaption>
+            </figure>
+            <div class="acciones-top">
+                <button class="btn accion">Notificaciones</button>
+                <button class="btn" onclick="location.href='inicio_sesion.html'">Cerrar sesión</button>
+            </div>
+        </header>
+
+        <section class="contenedor-paneles" id="contenedorPaneles" aria-live="polite">
+            <article id="panelPerfil" class="panel visible" tabindex="0">
+                <header>
+                    <h2>Perfil</h2>
+                    <p class="texto-muted">Información personal y resumen de progreso.</p>
+                </header>
+
+                <section class="grid-perfil card">
+                    <figure class="tarjeta-perfil">
+                        <img id="avatarGrande"
+                            src="https://ui-avatars.com/api/?name=Sebasti%C3%A1n+Mart%C3%ADnez&background=ffd166&color=0b1220"
+                            alt="Avatar Sebastián">
+                        <figcaption>
+                            <h3 id="nombreJugador">Sebastián Martínez</h3>
+                            <p class="texto-muted">Armador · Bogotá</p>
+                        </figcaption>
+                        <menu class="acciones-perfil">
+                            <button class="btn primary">Editar perfil</button>
+                            <button class="btn ghost">Subir foto</button>
+                        </menu>
+                    </figure>
+
+                    <section class="info-contacto">
+                        <h3>Datos de contacto</h3>
+                        <dl>
+                            <dt>Correo</dt>
+                            <dd>sebastian.martinez@example.com</dd>
+                            <dt>Teléfono</dt>
+                            <dd>+57 300 123 4567</dd>
+                            <dt>Club</dt>
+                            <dd>Bogotá Volley Club</dd>
+                            <dt>Experiencia</dt>
+                            <dd>5 años</dd>
+                        </dl>
+
+                        <h3>Resumen</h3>
+                        <ul class="resumen-estadisticas">
+                            <li><strong>82%</strong><span>Progreso</span></li>
+                            <li><strong>24</strong><span>Sesiones</span></li>
+                            <li><strong>128</strong><span>Feedback</span></li>
+                        </ul>
+                    </section>
+                </section>
+
+                <section class="historial card">
+                    <h3>Historial reciente</h3>
+                    <ol>
+                        <li>03/10/2025 · Salto en bloqueo — Mejora +5%</li>
+                        <li>01/10/2025 · Saque con precisión — Mejora +4%</li>
+                        <li>28/09/2025 · Recepción — Mejora +3%</li>
+                    </ol>
+                </section>
+            </article>
+
+            <article id="panelRutinas" class="panel" hidden>
+                <header>
+                    <h2>Rutinas</h2>
+                    <p class="texto-muted">Programas para corregir gestos técnicos.</p>
+                </header>
+
+                <section class="grid-tarjetas">
+                    <article class="tarjeta card">
+                        <header>
+                            <h3>Saque — Precisión</h3>
+                            <p class="texto-muted">Técnica y colocación.</p>
+                        </header>
+                        <p>Calentamiento, repeticiones y análisis de video.</p>
+                        <menu class="card-footer">
+                            <button class="btn primary">Iniciar</button>
+                            <button class="btn ghost">Detalles</button>
+                        </menu>
+                    </article>
+
+                    <article class="tarjeta card">
+                        <header>
+                            <h3>Recepción — Control</h3>
+                            <p class="texto-muted">Posición y pase.</p>
+                        </header>
+                        <p>Ejercicios de desplazamiento y control del pase.</p>
+                        <menu class="card-footer">
+                            <button class="btn primary">Iniciar</button>
+                            <button class="btn ghost">Detalles</button>
+                        </menu>
+                    </article>
+
+                    <article class="tarjeta card">
+                        <header>
+                            <h3>Remate — Potencia</h3>
+                            <p class="texto-muted">Brazo y salto.</p>
+                        </header>
+                        <p>Trabajo de fuerza y coordinación con colocador.</p>
+                        <menu class="card-footer">
+                            <button class="btn primary">Iniciar</button>
+                            <button class="btn ghost">Detalles</button>
+                        </menu>
+                    </article>
+
+                    <article class="tarjeta card">
+                        <header>
+                            <h3>Bloqueo — Sincronía</h3>
+                            <p class="texto-muted">Lectura y salto.</p>
+                        </header>
+                        <p>Entrenamientos de salto y tiempo de bloqueo.</p>
+                        <menu class="card-footer">
+                            <button class="btn primary">Iniciar</button>
+                            <button class="btn ghost">Detalles</button>
+                        </menu>
+                    </article>
+                </section>
+            </article>
+
+            <article id="panelProgreso" class="panel" hidden>
+                <header>
+                    <h2>Progreso</h2>
+                    <p class="texto-muted">Métricas por gesto técnico.</p>
+                </header>
+
+                <section class="bloques-avance">
+                    <article class="avance card" data-valor="85">
+                        <h3>Saque</h3>
+                        <div class="barra"><span style="width:0"></span></div>
+                        <p class="texto-pequeno">Precisión de colocación</p>
+                    </article>
+
+                    <article class="avance card" data-valor="78">
+                        <h3>Recepción</h3>
+                        <div class="barra"><span style="width:0"></span></div>
+                        <p class="texto-pequeno">Control y estabilidad</p>
+                    </article>
+
+                    <article class="avance card" data-valor="90">
+                        <h3>Remate</h3>
+                        <div class="barra"><span style="width:0"></span></div>
+                        <p class="texto-pequeno">Potencia</p>
+                    </article>
+
+                    <article class="avance card" data-valor="70">
+                        <h3>Bloqueo</h3>
+                        <div class="barra"><span style="width:0"></span></div>
+                        <p class="texto-pequeno">Efectividad defensiva</p>
+                    </article>
+                </section>
+
+                <section class="resumen card">
+                    <h3>Resumen</h3>
+                    <p>Trabaja la precisión en saques y mantén constancia en los entrenamientos.</p>
+                    <menu class="card-footer">
+                        <button class="btn ghost">Exportar CSV</button>
+                        <button class="btn primary">Ver análisis</button>
+                    </menu>
+                </section>
+            </article>
+
+
+            <article id="panelSesiones" class="panel" hidden>
+                <header>
+                    <h2>Reservar sesiones</h2>
+                    <p class="texto-muted">Escoge un horario y tipo de sesión.</p>
+                </header>
+
+                <section class="grid-sesiones">
+                    <article class="horario card">
+                        <header>
+                            <h3>08:00 — 09:00</h3>
+                            <p class="texto-muted">Individual · Cancha A</p>
+                        </header>
+                        <p>Coach: Andrés · Nivel: Avanzado</p>
+                        <menu class="card-footer"><button class="btn primary">Reservar</button></menu>
+                    </article>
+
+                    <article class="horario card">
+                        <header>
+                            <h3>10:00 — 11:00</h3>
+                            <p class="texto-muted">Grupal · Cancha B</p>
+                        </header>
+                        <p>Coach: Laura · Nivel: Intermedio</p>
+                        <menu class="card-footer"><button class="btn primary">Reservar</button></menu>
+                    </article>
+
+                    <article class="horario card">
+                        <header>
+                            <h3>16:00 — 17:00</h3>
+                            <p class="texto-muted">Evaluación · Cancha A</p>
+                        </header>
+                        <p>Videoanálisis + feedback.</p>
+                        <menu class="card-footer"><button class="btn primary">Reservar</button></menu>
+                    </article>
+
+                    <article class="horario card">
+                        <header>
+                            <h3>18:00 — 19:00</h3>
+                            <p class="texto-muted">Fuerza · Gimnasio</p>
+                        </header>
+                        <p>Trabajo de potencia y prevención de lesiones.</p>
+                        <menu class="card-footer"><button class="btn primary">Reservar</button></menu>
+                    </article>
+                </section>
+            </article>
+
+            <article id="panelChat" class="panel" hidden>
+                <header>
+                    <h2>Chat</h2>
+                    <p class="texto-muted">Mensajes de equipo y entrenadores.</p>
+                </header>
+
+                <section class="chat card">
+                    <ol class="lista-mensajes">
+                        <li><strong>Laura</strong>: Buen trabajo hoy</li>
+                        <li class="yo"><strong>Tú</strong>: Gracias! Practicaré el remate.</li>
+                        <li><strong>Coach</strong>: Nos vemos el sábado.</li>
+                    </ol>
+
+                    <form class="formulario-chat" onsubmit="return false;">
+                        <input type="text" placeholder="Escribe un mensaje..." aria-label="Mensaje">
+                        <button class="btn primary" disabled>Enviar</button>
+                    </form>
+                </section>
+            </article>
+        </section>
+    </main>
+
+    <script src="Dashboard.js" defer></script>
+</body>
+
+</html>
